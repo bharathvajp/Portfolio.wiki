@@ -25,7 +25,7 @@ Now that you have downloaded Netflix, follow the below steps to login to Netflix
 3. Enter the OTP code in the 4-digit text box and tap **Ok**.
 4. Select your preferred profile from the options, for example _Bharath_. You will be logged in to Netflix successfully.
 
-## 
+## Via Registered Email Id
 
 Now that you have downloaded Netflix, follow the below steps to login to Netflix: 
 
@@ -34,17 +34,47 @@ Now that you have downloaded Netflix, follow the below steps to login to Netflix
 3. Enter the OTP code in the 4-digit text box and tap **Ok**.
 4. Select your preferred profile from the options, for example _Bharath_. You will be logged in to Netflix successfully.
 
-## Forgot Registered Email Id/Mobile Number 
+## Forgot Password 
 
-If you forgot your registered email Id or the mobile number, follow the below instructions:
+If you forgot your password, follow the below instructions:
+
+1. Tap on **Get Help** dropdown box. You will be redirected to the **Update password, email or phone** webpage in your browser. 
+2. Select your preferred mode of resetting your password from the following options: **Email** or **Text Message (SMS)**. 
+3. Enter the email Id or mobile number to which you'd like to receive the instructions to reset your password in the _Email/Mobile number_ text box.
+4. Tap on the _Email Me_ or _Message Me_ button.
+
+The instructions to reset your password will be sent to your chosen communication channel, with which you can then reset your password.
+
+## Forgot Both Email Id and Password
+
+If you forgot both your registered email Id and password, follow the below instructions: 
+
+1. Tap on **Get Help** dropdown box. You will be redirected to the **Update password, email or phone** webpage in your browser.
+
+2. Tap on **I can't remember my email address or phone number**. The following **Forgot email or mobile number** page is displayed. 
+
+3. Enter your first name in the **First name on account** textbox. 
+
+4. Enter your last name in the **Last name on account** textbox. 
+
+5. Enter the credit/debit card number with which you had created the account in the **Credit or debit card number on file** textbox. 
+
+6. Tap on the **Find Account** button. 
 
 # Extras
 
 ## Can't Access Email Now
 
+1. Tap on **Get Help** dropdown box. 
+2. Tap on **I can not access this email right now**. The following page is displayed.
+3. Enter the account password in the **Password** text box. 
+
+If you forgot your account password, and choose to log in with the registered email id, tap on **Change**. You'll be redirected to the Netflix login page. You can then refer to [Logging in via Registed Mobile Number](#).
+
 ## Can't Access Mobile Now 
 
 1. Tap on **Get Help** dropdown box. 
 2. Tap on **I can not access this mobile right now**. The following page is displayed.
-3. Enter the account password in the **Password** text box. If you forgot your account password, and choose to log in with the registered email id, tap on **Change**. You'll be redirected to the Netflix login page. You can then refer to [Logging in via Registed Email Id](#)
-3. 
+3. Enter the account password in the **Password** text box. 
+
+If you forgot your account password, and choose to log in with the registered email id, tap on **Change**. You'll be redirected to the Netflix login page. You can then refer to [Logging in via Registed Email Id](#).
