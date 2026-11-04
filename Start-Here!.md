@@ -1,0 +1,12 @@
+A simple page intended for showcasing some of my publicly available works: 
+
+Most of my works are not available online due to NDA. However, I request you to check out my publicly available documentation for Devtron (one of my previous organizations), an integration platform for K8s: 
+
+* [Documentation with video tutorial](https://docs.devtron.ai/docs/user-guide/creating-application/base-config/deployment-template)
+
+* [Complete Enterprise Feature Documentation](https://docs.devtron.ai/docs/user-guide/creating-application/environment-overrides)
+
+Apart from the above samples, kindly checkout my other documentation samples as well: 
+
+* [Sample Netflix Login Module Documentation](https://github.com/bharathvajp/Portfolio/wiki/Login-to-Netflix-%5Bvia-iPad-OS%5D:-Sample-Module-Documentation)
+
