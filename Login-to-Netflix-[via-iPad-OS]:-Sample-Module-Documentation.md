@@ -36,8 +36,8 @@ Now that you have downloaded Netflix, follow the below steps to login to Netflix
 
 ## Forgot Email or Registered Mobile Number 
 
-## Extras
+# Extras
 
-### Can't Access Email Now
+## Can't Access Email Now
 
-### Can't Access Mobile Now 
+## Can't Access Mobile Now 
