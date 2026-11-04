@@ -21,23 +21,30 @@ Follow the below instructions to download Netflix on your iPad:
 Now that you have downloaded Netflix, follow the below steps to login to Netflix: 
 
 1. Tap on **Sign In**, if you already have a Netflix account. If you do not have a Netflix account, refer to [Creating a Netflix Account](#) for more information.
-2. Enter the registered mobile number in the **Enter your info to sign in** text box. A one-time password will be sent to the mobile number.
+2. Enter the registered mobile number in the **Enter your info to sign in** text box. A one-time password will be sent to the mobile number. If you forgot the registered mobile number, kindly refer to [Forgot Registered Email Id/Mobile Number](#) section. 
 3. Enter the OTP code in the 4-digit text box and tap **Ok**.
 4. Select your preferred profile from the options, for example _Bharath_. You will be logged in to Netflix successfully.
 
-## Via Registered Email Id 
+## 
 
 Now that you have downloaded Netflix, follow the below steps to login to Netflix: 
 
 1. Tap on **Sign In**, if you already have a Netflix account. If you do not have a Netflix account, refer to [Creating a Netflix Account](#) for more information.
-2. Enter the registered email Id in the **Enter your info to sign in** text box. A one-time password will be sent to the registered email Id.
+2. Enter the registered email Id in the **Enter your info to sign in** text box. A one-time password will be sent to the registered email Id. If you forgot the registered email Id, kindly refer to [Forgot Registered Email Id/Mobile Number](#) section. 
 3. Enter the OTP code in the 4-digit text box and tap **Ok**.
 4. Select your preferred profile from the options, for example _Bharath_. You will be logged in to Netflix successfully.
 
-## Forgot Registered Email / Mobile Number 
+## Forgot Registered Email Id/Mobile Number 
+
+If you forgot your registered email Id or the mobile number, follow the below instructions:
 
 # Extras
 
 ## Can't Access Email Now
 
 ## Can't Access Mobile Now 
+
+1. Tap on **Get Help** dropdown box. 
+2. Tap on **I can not access this mobile right now**. The following page is displayed.
+3. Enter the account password in the **Password** text box. If you forgot your account password, and choose to log in with the registered email id, tap on **Change**. You'll be redirected to the Netflix login page. You can then refer to [Logging in via Registed Email Id](#)
+3. 
