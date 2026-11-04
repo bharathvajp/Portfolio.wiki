@@ -29,7 +29,7 @@ Now that you have downloaded Netflix, follow the below steps to login to Netflix
 3. Enter the OTP code in the 4-digit text box and tap **Ok**.
 4. Select your preferred profile from the options, for example _Bharath_. You will be logged in to Netflix successfully.
 
-### If You Can't Access Mobile Now 
+### Unable to Access Mobile
 
 1. Tap on **Get Help** dropdown box. 
 2. Tap on **I can not access this mobile right now**. The following page is displayed.
@@ -46,7 +46,7 @@ Now that you have downloaded Netflix, follow the below steps to login to Netflix
 3. Enter the OTP code in the 4-digit text box and tap **Ok**.
 4. Select your preferred profile from the options, for example _Bharath_. You will be logged in to Netflix successfully.
 
-### If You Can't Access Email Now
+### Unable to Access Email
 
 1. Tap on **Get Help** dropdown box. 
 2. Tap on **I can not access this email right now**. The following page is displayed.
