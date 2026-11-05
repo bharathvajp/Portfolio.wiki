@@ -10,3 +10,7 @@ Apart from the above samples, kindly checkout my other documentation samples as 
 
 * [Sample Netflix Login Module Documentation](https://github.com/bharathvajp/Portfolio/wiki/Login-to-Netflix-%5Bvia-iPad-OS%5D:-Sample-Module-Documentation)
 
+
+
+*** 
+Apart from all this, I'm also a Writer on Medium. If you'd like to know me as a person, I invite you to check out my profile: https://medium.com/@bharathvajspeaks
