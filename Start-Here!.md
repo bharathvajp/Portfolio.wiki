@@ -6,7 +6,7 @@ Most of my works are not available online due to NDA. However, I request you to 
 
 * [Complete Enterprise Feature Documentation](https://docs.devtron.ai/docs/user-guide/creating-application/environment-overrides)
 
-Apart from the above samples, kindly checkout my other documentation samples as well: 
+Apart from the above samples, kindly checkout my other documentation sample as well. More on the way.
 
 * [Sample Netflix Login Module Documentation](https://github.com/bharathvajp/Portfolio/wiki/Login-to-Netflix-%5Bvia-iPad-OS%5D:-Sample-Module-Documentation) - This is a WIP, by the way.
 
